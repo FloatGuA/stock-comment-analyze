@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:guba.eastmoney.com)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "WebFetch(domain:gubaapi.eastmoney.com)",
+      "Bash(ls:*)"
+    ]
+  }
+}
